@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PG2_13-1_ 静的メンバ変数", "PG2_13-1_ 静的メンバ変数.vcxproj", "{AC7401C1-7B74-44E4-BEAA-774F9988E821}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Develop|x64 = Develop|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC7401C1-7B74-44E4-BEAA-774F9988E821}.Debug|x64.ActiveCfg = Debug|x64
+		{AC7401C1-7B74-44E4-BEAA-774F9988E821}.Debug|x64.Build.0 = Debug|x64
+		{AC7401C1-7B74-44E4-BEAA-774F9988E821}.Develop|x64.ActiveCfg = Develop|x64
+		{AC7401C1-7B74-44E4-BEAA-774F9988E821}.Develop|x64.Build.0 = Develop|x64
+		{AC7401C1-7B74-44E4-BEAA-774F9988E821}.Release|x64.ActiveCfg = Release|x64
+		{AC7401C1-7B74-44E4-BEAA-774F9988E821}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3784DE8B-3260-440C-9822-526A7383958D}
+	EndGlobalSection
+EndGlobal
